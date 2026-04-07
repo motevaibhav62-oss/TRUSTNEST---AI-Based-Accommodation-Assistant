@@ -1,0 +1,162 @@
+{
+  "project_name": "TrustNest - AI-Based Accommodation Assistant",
+  "theme": {
+    "archetype": "Organic & Earthy",
+    "mode": "Light default, Dark mode supported",
+    "vibe": "Trustworthy, Transparent, Grounded, Premium, Approachable",
+    "reasoning": "Real estate and accommodation decisions require high trust. A warm, organic palette reduces the 'clinical' feel of typical AI tools and creates an emotional connection, while crisp typography ensures data clarity."
+  },
+  "typography": {
+    "rules": {
+      "anti_default": "No Inter or generic sans for headings.",
+      "hierarchy_gap": "Jump between heading and subheading must not exceed 2 Tailwind steps.",
+      "letter_spacing": "Tight tracking (-0.02em to -0.04em) on all headings above 32px."
+    },
+    "fonts": {
+      "heading": {
+        "family": "Outfit",
+        "weights": ["400", "500", "600", "700"],
+        "usage": "All H1-H6, large stat numbers, and prominent UI labels."
+      },
+      "body": {
+        "family": "Figtree",
+        "weights": ["300", "400", "500", "600"],
+        "usage": "All paragraphs, standard UI text, inputs."
+      },
+      "mono": {
+        "family": "Chivo Mono",
+        "weights": ["400", "500"],
+        "usage": "AI score digits, price tags, technical metrics."
+      }
+    },
+    "scales": {
+      "h1": "text-4xl sm:text-5xl lg:text-6xl tracking-tight leading-[1.1]",
+      "h2": "text-2xl sm:text-3xl lg:text-4xl tracking-tight leading-[1.2]",
+      "h3": "text-xl sm:text-2xl tracking-tight leading-[1.3]",
+      "h4": "text-lg sm:text-xl font-medium",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm leading-normal",
+      "overline": "text-xs uppercase tracking-[0.2em] font-medium"
+    }
+  },
+  "colors": {
+    "light": {
+      "background": "#FDFBF7",
+      "surface": "#FFFFFF",
+      "foreground": "#1A1A1A",
+      "muted": "#F3F1ED",
+      "muted_foreground": "#6B6A68",
+      "primary": "#2C4C3B",
+      "primary_foreground": "#FFFFFF",
+      "secondary": "#E8ECE9",
+      "secondary_foreground": "#2C4C3B",
+      "accent": "#C86A51",
+      "accent_foreground": "#FFFFFF",
+      "border": "#E5E3DF",
+      "glass": "bg-white/70 backdrop-blur-xl border-white/40 shadow-sm"
+    },
+    "dark": {
+      "background": "#121210",
+      "surface": "#1A1A18",
+      "foreground": "#EDEDEB",
+      "muted": "#262624",
+      "muted_foreground": "#9CA3AF",
+      "primary": "#5C7C6B",
+      "primary_foreground": "#0A0A0A",
+      "secondary": "#2A322E",
+      "secondary_foreground": "#EDEDEB",
+      "accent": "#D17D67",
+      "accent_foreground": "#0A0A0A",
+      "border": "#333330",
+      "glass": "bg-black/60 backdrop-blur-xl border-white/10 shadow-sm"
+    },
+    "semantic": {
+      "score_high": "#16A34A",
+      "score_medium": "#D97706",
+      "score_low": "#DC2626"
+    }
+  },
+  "layout_spacing": {
+    "philosophy": "Generous Spacing. Use p-6 or p-8 inside cards. Let the properties breathe.",
+    "bento_grid": {
+      "description": "Use for Property Details Page and Dashboard overviews.",
+      "container": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
+      "hero_span": "md:col-span-8 row-span-2",
+      "sidebar_span": "md:col-span-4"
+    },
+    "border_radius": "rounded-2xl for main containers, rounded-xl for inner images, rounded-full for badges and buttons."
+  },
+  "components": {
+    "cards": {
+      "style": "Flat surface, 1px subtle border (border-border), no default shadow. Hover: -translate-y-1, shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+      "padding": "p-0 overflow-hidden"
+    },
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 transition-all rounded-full px-6 py-2.5 font-medium",
+      "secondary": "bg-secondary text-secondary-foreground hover:bg-secondary/80 transition-all rounded-full px-6 py-2.5 font-medium"
+    },
+    "ai_score_badge": {
+      "style": "Inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-medium border",
+      "high": "bg-green-50 text-green-700 border-green-200 dark:bg-green-950/30 dark:border-green-900",
+      "medium": "bg-yellow-50 text-yellow-700 border-yellow-200 dark:bg-yellow-950/30 dark:border-yellow-900",
+      "low": "bg-red-50 text-red-700 border-red-200 dark:bg-red-950/30 dark:border-red-900"
+    },
+    "header": {
+      "style": "fixed top-0 w-full z-50 glassmorphism (use 'glass' token from colors). Must have 1px inner border."
+    },
+    "inputs": {
+      "style": "bg-transparent border border-border focus:ring-2 focus:ring-primary/20 focus:border-primary rounded-xl px-4 py-3"
+    }
+  },
+  "assets": {
+    "images": {
+      "hero_backgrounds": [
+        "https://images.unsplash.com/photo-1700166066130-646fd42f83a9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHdhcm0lMjBtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzc1NTU4OTQ0fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1773638381224-0740d0bb86aa?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMHdhcm0lMjBtb2Rlcm4lMjBhcmNoaXRlY3R1cmV8ZW58MHx8fHwxNzc1NTU4OTQ0fDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "properties": [
+        "https://images.unsplash.com/photo-1757439402190-99b73ac8e807?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBtaW5pbWFsJTIwYXBhcnRtZW50JTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc3NTU1ODkzMXww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1724582586458-a51791349977?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHxtb2Rlcm4lMjBtaW5pbWFsJTIwYXBhcnRtZW50JTIwaW50ZXJpb3IlMjBsaXZpbmclMjByb29tfGVufDB8fHx8MTc3NTU1ODkzMXww&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1639751787355-bbc3ed1fd639?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2ODh8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBraXRjaGVuJTIwaW50ZXJpb3IlMjB1cHNjYWxlfGVufDB8fHx8MTc3NTU1ODk0NHww&ixlib=rb-4.1.0&q=85"
+      ],
+      "exterior": [
+        "https://images.unsplash.com/photo-1758467614578-da764d002b53?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwzfHxtaW5pbWFsaXN0JTIwY2l0eSUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzc1NTU4OTMxfDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1750544520999-82f1318f9f45?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1MTN8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwY2l0eSUyMGFwYXJ0bWVudCUyMGJ1aWxkaW5nJTIwZXh0ZXJpb3J8ZW58MHx8fHwxNzc1NTU4OTMxfDA&ixlib=rb-4.1.0&q=85"
+      ],
+      "avatars": [
+        "https://images.unsplash.com/photo-1758600587815-b654d1405e83?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwyfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIweW91bmclMjBwZXJzb24lMjBzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc1NTU4OTQ0fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1589386417686-0d34b5903d23?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIweW91bmclMjBwZXJzb24lMjBzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc1NTU4OTQ0fDA&ixlib=rb-4.1.0&q=85",
+        "https://images.unsplash.com/photo-1758874384753-b9672af6b063?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIweW91bmclMjBwZXJzb24lMjBzbWlsaW5nJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzc1NTU4OTQ0fDA&ixlib=rb-4.1.0&q=85"
+      ]
+    },
+    "icons": {
+      "library": "lucide-react",
+      "instruction": "Use lucide-react for all standard icons. Ensure stroke width is consistent (usually 1.5 or 2)."
+    }
+  },
+  "animation_motion": {
+    "philosophy": "Meaningful micro-interactions.",
+    "hover_states": "All buttons scale active to 0.98. Property cards translate up by 4px on hover.",
+    "page_transitions": "Framer Motion: Fade in with slight y-axis up movement (opacity: 0, y: 10 -> opacity: 1, y: 0) for lists and grids.",
+    "accessibility": "Respect prefers-reduced-motion."
+  },
+  "pages_instructions": {
+    "LandingPage": {
+      "Hero": "Must feature the smart search bar prominently over a muted abstract architecture background with a gradient overlay (bg-white/40). Do not use pure black overlays. The search bar must use Shadcn components but heavily customized to look like a floating pill-shaped module.",
+      "HowItWorks": "Use a bento-grid layout to explain features rather than standard 3-column icons.",
+      "Testimonials": "Use masonry or horizontal scroll with avatar images provided."
+    },
+    "UserDashboard": {
+      "Structure": "Control Room grid style (grid-cols-4). Use Shadcn charts (recharts) for analytics if any, otherwise dense filterable property grids.",
+      "Filters": "Sticky sidebar filters with 'glassmorphism' background so they don't feel heavy."
+    },
+    "PropertyDetails": {
+      "Hero": "Bento Grid: 1 massive hero image (col-span-8 row-span-2) and 2 smaller side images (col-span-4).",
+      "AI_Metrics": "Use Circular Progress components for Livability Score. Display Trust Badge prominently."
+    }
+  },
+  "testing_attributes": {
+    "rule": "All interactive and key informational elements MUST include a 'data-testid' attribute.",
+    "format": "kebab-case, role-based. e.g. data-testid='property-card-link'"
+  }
+}
