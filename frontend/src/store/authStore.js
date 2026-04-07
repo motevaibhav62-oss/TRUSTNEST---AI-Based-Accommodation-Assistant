@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { persist } from 'zustand/middleware';
+import { persist, createJSONStorage } from 'zustand/middleware';
 
 const useAuthStore = create(
   persist(
@@ -17,7 +17,8 @@ const useAuthStore = create(
       })),
     }),
     {
-      name: 'auth-storage',
+      name: 'trustnest-auth',
+      storage: createJSONStorage(() => localStorage),
     }
   )
 );

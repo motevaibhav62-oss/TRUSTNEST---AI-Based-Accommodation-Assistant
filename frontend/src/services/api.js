@@ -12,7 +12,7 @@ const api = axios.create({
 
 api.interceptors.request.use(
   (config) => {
-    const token = localStorage.getItem('auth-storage');
+    const token = localStorage.getItem('trustnest-auth');
     if (token) {
       try {
         const authData = JSON.parse(token);
@@ -32,7 +32,7 @@ api.interceptors.response.use(
   (response) => response,
   (error) => {
     if (error.response?.status === 401) {
-      localStorage.removeItem('auth-storage');
+      localStorage.removeItem('trustnest-auth');
       window.location.href = '/login';
     }
     return Promise.reject(error);
